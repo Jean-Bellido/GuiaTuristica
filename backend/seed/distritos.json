@@ -1,0 +1,1031 @@
+[
+  {
+    "id": "030304",
+    "nombre": "Juan Espinoza Medrano",
+    "provincia": "Antabamba",
+    "capital": "Mollebamba",
+    "recursos": [
+      "Pueblo tradicional de Mollebamba",
+      "templo",
+      "arquitectura local",
+      "paisajes andinos y patrimonio cultural"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030406",
+    "nombre": "Cotaruse",
+    "provincia": "Aymaraes",
+    "capital": "Cotaruse",
+    "recursos": [
+      "Paisajes altoandinos",
+      "caminos rurales",
+      "comunidades ganaderas",
+      "capillas y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030301",
+    "nombre": "Antabamba",
+    "provincia": "Antabamba",
+    "capital": "Antabamba",
+    "recursos": [
+      "Plaza de Armas",
+      "templo",
+      "arquitectura tradicional",
+      "paisajes de montaña",
+      "mercados y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030403",
+    "nombre": "Caraybamba",
+    "provincia": "Aymaraes",
+    "capital": "Caraybamba",
+    "recursos": [
+      "Paisajes de altura",
+      "montañas",
+      "caminos tradicionales",
+      "patrimonio comunal y festividades locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030303",
+    "nombre": "Huaquirca",
+    "provincia": "Antabamba",
+    "capital": "Huaquirca",
+    "recursos": [
+      "Montañas",
+      "paisajes altoandinos",
+      "comunidades ganaderas",
+      "patrimonio religioso y festividades locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030307",
+    "nombre": "Sabaino",
+    "provincia": "Antabamba",
+    "capital": "Sabaino",
+    "recursos": [
+      "Paisajes naturales",
+      "montañas",
+      "comunidades campesinas",
+      "tradiciones ganaderas y celebraciones religiosas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030713",
+    "nombre": "Virundo",
+    "provincia": "Grau",
+    "capital": "San Juan de Virundo",
+    "recursos": [
+      "Paisajes de montaña",
+      "patrimonio comunal",
+      "agricultura",
+      "ganadería y fiestas tradicionales. Confirmar denominación oficial"
+    ],
+    "verificar": true
+  },
+  {
+    "id": "030305",
+    "nombre": "Oropesa",
+    "provincia": "Antabamba",
+    "capital": "Oropesa",
+    "recursos": [
+      "Paisajes de montaña",
+      "comunidades rurales",
+      "caminos tradicionales",
+      "agricultura, ganadería y celebraciones patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030401",
+    "nombre": "Chalhuanca",
+    "provincia": "Aymaraes",
+    "capital": "Chalhuanca",
+    "recursos": [
+      "Plaza de Armas",
+      "templo",
+      "arquitectura tradicional",
+      "paisaje del río Chalhuanca",
+      "mercados y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030705",
+    "nombre": "Mamara",
+    "provincia": "Grau",
+    "capital": "Mamara",
+    "recursos": [
+      "Arquitectura religiosa e histórica",
+      "templo",
+      "plaza y patrimonio tradicional del pueblo"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030711",
+    "nombre": "Turpay",
+    "provincia": "Grau",
+    "capital": "Turpay",
+    "recursos": [
+      "Paisajes altoandinos",
+      "tradiciones comunales",
+      "patrimonio religioso y festividades patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030709",
+    "nombre": "San Antonio",
+    "provincia": "Grau",
+    "capital": "San Antonio",
+    "recursos": [
+      "Paisajes de montaña",
+      "agricultura",
+      "ganadería",
+      "capillas y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030707",
+    "nombre": "Pataypampa",
+    "provincia": "Grau",
+    "capital": "Pataypampa",
+    "recursos": [
+      "Paisajes de altura",
+      "comunidades campesinas",
+      "tradiciones ganaderas",
+      "caminos y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030410",
+    "nombre": "Pocohuanca",
+    "provincia": "Aymaraes",
+    "capital": "Pocohuanca",
+    "recursos": [
+      "Montañas",
+      "paisajes naturales",
+      "comunidades agrícolas y ganaderas",
+      "fiestas patronales y caminos tradicionales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030417",
+    "nombre": "Yanaca",
+    "provincia": "Aymaraes",
+    "capital": "Yanaca",
+    "recursos": [
+      "Paisajes altoandinos",
+      "arquitectura local",
+      "tradiciones agrícolas",
+      "capillas y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030412",
+    "nombre": "Sañayca",
+    "provincia": "Aymaraes",
+    "capital": "Sañayca",
+    "recursos": [],
+    "verificar": false
+  },
+  {
+    "id": "030306",
+    "nombre": "Pachaconas",
+    "provincia": "Antabamba",
+    "capital": "Pachaconas",
+    "recursos": [
+      "Paisajes altoandinos",
+      "patrimonio comunal",
+      "tradiciones agrícolas y ganaderas",
+      "iglesias y fiestas locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030413",
+    "nombre": "Soraya",
+    "provincia": "Aymaraes",
+    "capital": "Soraya",
+    "recursos": [
+      "Paisajes rurales",
+      "patrimonio religioso",
+      "caminos tradicionales y celebraciones locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030504",
+    "nombre": "Haquira",
+    "provincia": "Cotabambas",
+    "capital": "Haquira",
+    "recursos": [
+      "Plaza",
+      "templo y arquitectura tradicional",
+      "patrimonio histórico",
+      "paisajes andinos y festividades locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030210",
+    "nombre": "Pampachiri",
+    "provincia": "Andahuaylas",
+    "capital": "Pampachiri",
+    "recursos": [
+      "Bosque de piedras de Pánkula y Pampa de Pabellones",
+      "formaciones conocidas como Casa de los Pitufos",
+      "paisajes y comunidades rurales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030302",
+    "nombre": "El Oro",
+    "provincia": "Antabamba",
+    "capital": "Ayahuay",
+    "recursos": [
+      "Paisajes rurales",
+      "comunidades campesinas",
+      "tradiciones agrícolas y ganaderas",
+      "fiestas patronales. Confirmar denominación administrativa"
+    ],
+    "verificar": true
+  },
+  {
+    "id": "030710",
+    "nombre": "Santa Rosa",
+    "provincia": "Grau",
+    "capital": "Santa Rosa",
+    "recursos": [
+      "Comunidades rurales",
+      "paisajes andinos",
+      "costumbres agrícolas y ganaderas y celebraciones locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030402",
+    "nombre": "Capaya",
+    "provincia": "Aymaraes",
+    "capital": "Capaya",
+    "recursos": [
+      "Paisajes andinos",
+      "comunidades agrícolas",
+      "iglesias y capillas",
+      "fiestas patronales y costumbres comunales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030712",
+    "nombre": "Vilcabamba",
+    "provincia": "Grau",
+    "capital": "Vilcabamba",
+    "recursos": [
+      "Paisajes rurales",
+      "caminos tradicionales",
+      "comunidades campesinas y celebraciones religiosas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030706",
+    "nombre": "Micaela Bastidas",
+    "provincia": "Grau",
+    "capital": "Ayrihuanca",
+    "recursos": [
+      "Paisajes andinos",
+      "comunidades rurales",
+      "patrimonio cultural",
+      "tradiciones agrícolas y celebraciones locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030506",
+    "nombre": "Challhuahuacho",
+    "provincia": "Cotabambas",
+    "capital": "Challhuahuacho",
+    "recursos": [
+      "Sitio arqueológico de Marcapuchungo",
+      "paisajes altoandinos",
+      "patrimonio comunitario y tradiciones locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030211",
+    "nombre": "Pomacocha",
+    "provincia": "Andahuaylas",
+    "capital": "Pomacocha",
+    "recursos": [
+      "Paisajes andinos",
+      "posibles recursos lacustres por verificar",
+      "tradiciones agrícolas y fiestas patronales"
+    ],
+    "verificar": true
+  },
+  {
+    "id": "030407",
+    "nombre": "Huayllo",
+    "provincia": "Aymaraes",
+    "capital": "Huayllo",
+    "recursos": [
+      "Paisajes rurales",
+      "tradiciones agrícolas",
+      "patrimonio comunal y celebraciones religiosas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030408",
+    "nombre": "Justo Apu Sahuaraura",
+    "provincia": "Aymaraes",
+    "capital": "Pichihua",
+    "recursos": [
+      "Paisajes andinos",
+      "pueblos tradicionales",
+      "patrimonio histórico y tradiciones locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030414",
+    "nombre": "Tapairihua",
+    "provincia": "Aymaraes",
+    "capital": "Tapairihua",
+    "recursos": [
+      "Valles",
+      "montañas",
+      "comunidades agrícolas",
+      "patrimonio cultural y festividades tradicionales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030714",
+    "nombre": "Curasco",
+    "provincia": "Grau",
+    "capital": "Curasco",
+    "recursos": [
+      "Paisajes andinos",
+      "comunidades campesinas",
+      "arquitectura local y festividades patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030708",
+    "nombre": "Progreso",
+    "provincia": "Grau",
+    "capital": "Progreso",
+    "recursos": [
+      "Paisajes rurales",
+      "comunidades tradicionales",
+      "patrimonio local y festividades religiosas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030701",
+    "nombre": "Chuquibambilla",
+    "provincia": "Grau",
+    "capital": "Chuquibambilla",
+    "recursos": [
+      "Plaza",
+      "templo",
+      "arquitectura tradicional",
+      "mercados",
+      "paisajes andinos y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030416",
+    "nombre": "Toraya",
+    "provincia": "Aymaraes",
+    "capital": "Toraya",
+    "recursos": [
+      "Paisajes de montaña",
+      "caminos tradicionales",
+      "comunidades agrícolas y celebraciones comunales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030206",
+    "nombre": "Huayana",
+    "provincia": "Andahuaylas",
+    "capital": "Huayana",
+    "recursos": [
+      "Paisajes rurales",
+      "patrimonio comunal",
+      "tradiciones agrícolas",
+      "festividades y ferias locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030214",
+    "nombre": "San Miguel de Chaccrampa",
+    "provincia": "Andahuaylas",
+    "capital": "Chaccrampa",
+    "recursos": [
+      "Paisajes agrícolas",
+      "comunidades campesinas",
+      "capillas y festividades patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030404",
+    "nombre": "Chapimarca",
+    "provincia": "Aymaraes",
+    "capital": "Chapimarca",
+    "recursos": [
+      "Paisajes rurales",
+      "arquitectura religiosa",
+      "tradiciones agrícolas",
+      "ferias y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030405",
+    "nombre": "Colcabamba",
+    "provincia": "Aymaraes",
+    "capital": "Colcabamba",
+    "recursos": [
+      "Paisajes de montaña",
+      "comunidades campesinas",
+      "cultivos tradicionales y celebraciones religiosas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030505",
+    "nombre": "Mara",
+    "provincia": "Cotabambas",
+    "capital": "Mara",
+    "recursos": [
+      "Paisajes rurales",
+      "comunidades agrícolas y ganaderas",
+      "caminos tradicionales",
+      "capillas y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030704",
+    "nombre": "Huayllati",
+    "provincia": "Grau",
+    "capital": "Huayllati",
+    "recursos": [
+      "Paisajes altoandinos",
+      "agricultura",
+      "ganadería",
+      "caminos tradicionales y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030102",
+    "nombre": "Chacoche",
+    "provincia": "Abancay",
+    "capital": "Chacoche",
+    "recursos": [
+      "Paisajes rurales",
+      "comunidades campesinas",
+      "arquitectura local",
+      "caminos tradicionales",
+      "festividades patronales y ferias agropecuarias"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030702",
+    "nombre": "Curpahuasi",
+    "provincia": "Grau",
+    "capital": "Curpahuasi",
+    "recursos": [
+      "Paisajes de montaña",
+      "comunidades agrícolas",
+      "caminos rurales",
+      "iglesias y festividades tradicionales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030217",
+    "nombre": "Tumay Huaraca",
+    "provincia": "Andahuaylas",
+    "capital": "Umamarca",
+    "recursos": [
+      "Paisajes andinos",
+      "comunidades rurales",
+      "caminos tradicionales",
+      "fiestas patronales y costumbres agrícolas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030203",
+    "nombre": "Chiara",
+    "provincia": "Andahuaylas",
+    "capital": "Chiara",
+    "recursos": [
+      "Paisajes andinos",
+      "agricultura",
+      "tradiciones comunales",
+      "iglesias y fiestas religiosas locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030411",
+    "nombre": "San Juan de Chacña",
+    "provincia": "Aymaraes",
+    "capital": "San Juan de Chacña",
+    "recursos": [
+      "Paisajes andinos",
+      "capillas",
+      "tradiciones comunales",
+      "agricultura y festividades patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030409",
+    "nombre": "Lucre",
+    "provincia": "Aymaraes",
+    "capital": "Lucre",
+    "recursos": [
+      "Paisajes rurales",
+      "arquitectura local",
+      "agricultura",
+      "fiestas religiosas y costumbres comunales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030415",
+    "nombre": "Tintay",
+    "provincia": "Aymaraes",
+    "capital": "Tintay",
+    "recursos": [
+      "Paisajes del valle",
+      "cultivos",
+      "poblaciones tradicionales",
+      "iglesias y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030103",
+    "nombre": "Circa",
+    "provincia": "Abancay",
+    "capital": "Circa",
+    "recursos": [
+      "Paisajes andinos",
+      "pueblos tradicionales",
+      "iglesias y capillas",
+      "fiestas patronales",
+      "danzas y costumbres agrícolas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030503",
+    "nombre": "Coyllurqui",
+    "provincia": "Cotabambas",
+    "capital": "Coyllurqui",
+    "recursos": [
+      "Paisajes altoandinos",
+      "comunidades campesinas",
+      "ferias agropecuarias",
+      "iglesias y celebraciones patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030703",
+    "nombre": "Gamarra",
+    "provincia": "Grau",
+    "capital": "Palpacachi",
+    "recursos": [
+      "Paisajes rurales",
+      "comunidades campesinas",
+      "patrimonio local y celebraciones patronales. Confirmar denominación administrativa"
+    ],
+    "verificar": true
+  },
+  {
+    "id": "030212",
+    "nombre": "San Antonio de Cachi",
+    "provincia": "Andahuaylas",
+    "capital": "San Antonio de Cachi",
+    "recursos": [
+      "Paisajes rurales",
+      "producción agrícola",
+      "tradiciones comunales y celebraciones religiosas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030218",
+    "nombre": "Turpo",
+    "provincia": "Andahuaylas",
+    "capital": "Turpo",
+    "recursos": [
+      "Paisajes rurales",
+      "producción agrícola",
+      "comunidades campesinas",
+      "música y festividades locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030501",
+    "nombre": "Tambobamba",
+    "provincia": "Cotabambas",
+    "capital": "Tambobamba",
+    "recursos": [
+      "Plaza",
+      "templo",
+      "arquitectura local",
+      "paisajes andinos",
+      "mercados",
+      "fiestas patronales y gastronomía"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030205",
+    "nombre": "Huancaray",
+    "provincia": "Andahuaylas",
+    "capital": "Huancaray",
+    "recursos": [
+      "Paisajes de valle",
+      "pueblos tradicionales",
+      "agricultura",
+      "capillas y celebraciones locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030106",
+    "nombre": "Lambrama",
+    "provincia": "Abancay",
+    "capital": "Lambrama",
+    "recursos": [
+      "Templo colonial de Caype",
+      "templo de San Blas",
+      "referencias locales a Qaraya y Chaypaya",
+      "arquitectura y tradiciones comunales. Verificar fichas oficiales"
+    ],
+    "verificar": true
+  },
+  {
+    "id": "030107",
+    "nombre": "Pichirhua",
+    "provincia": "Abancay",
+    "capital": "Pichirhua",
+    "recursos": [
+      "Paisajes del valle del Pachachaca",
+      "comunidades agrícolas",
+      "producción local",
+      "capillas y celebraciones patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030502",
+    "nombre": "Cotabambas",
+    "provincia": "Cotabambas",
+    "capital": "Cotabambas",
+    "recursos": [
+      "Paisajes de montaña",
+      "comunidades tradicionales",
+      "arquitectura religiosa",
+      "caminos y costumbres agrícolas y ganaderas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030201",
+    "nombre": "Andahuaylas",
+    "provincia": "Andahuaylas",
+    "capital": "Andahuaylas",
+    "recursos": [
+      "Plaza de Armas",
+      "catedral",
+      "puente sobre el río Chumbao",
+      "mirador de Huayhuaca",
+      "calles tradicionales",
+      "mercados y gastronomía"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030213",
+    "nombre": "San Jerónimo",
+    "provincia": "Andahuaylas",
+    "capital": "San Jeronimo",
+    "recursos": [
+      "Plaza",
+      "templo",
+      "talleres y mercados tradicionales",
+      "artesanía",
+      "gastronomía y festividades"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030215",
+    "nombre": "Santa María de Chicmo",
+    "provincia": "Andahuaylas",
+    "capital": "Santa Maria de Chicmo",
+    "recursos": [
+      "Paisajes rurales",
+      "cultivos",
+      "ferias agrícolas",
+      "costumbres tradicionales y celebraciones religiosas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030607",
+    "nombre": "Uranmarca",
+    "provincia": "Chincheros",
+    "capital": "Uranmarca",
+    "recursos": [
+      "Sitio arqueológico de Muyu Muyu",
+      "paisajes del río Pampas",
+      "patrimonio arqueológico y tradiciones locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030204",
+    "nombre": "Huancarama",
+    "provincia": "Andahuaylas",
+    "capital": "Huancarama",
+    "recursos": [
+      "Plaza y templo local",
+      "paisajes agrícolas",
+      "producción agropecuaria",
+      "ferias y festividades patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030603",
+    "nombre": "Cocharcas",
+    "provincia": "Chincheros",
+    "capital": "Cocharcas",
+    "recursos": [
+      "Santuario de Nuestra Señora de Cocharcas",
+      "arquitectura religiosa",
+      "peregrinación y festividad mariana"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030101",
+    "nombre": "Abancay",
+    "provincia": "Abancay",
+    "capital": "Abancay",
+    "recursos": [
+      "Plaza de Armas",
+      "Catedral",
+      "Plaza Micaela Bastidas",
+      "calle Miscabamba",
+      "ex Casa Hacienda Illanya y museo",
+      "puente colonial de Pachachaca",
+      "casonas, miradores y mercados"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030109",
+    "nombre": "Tamburco",
+    "provincia": "Abancay",
+    "capital": "Tamburco",
+    "recursos": [
+      "Santuario Nacional de Ampay",
+      "bosques de intimpa",
+      "lagunas de altura",
+      "senderos naturales y miradores"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030209",
+    "nombre": "Pacucha",
+    "provincia": "Andahuaylas",
+    "capital": "Pacucha",
+    "recursos": [
+      "Laguna de Pacucha",
+      "complejo arqueológico de Sóndor",
+      "paisajes del valle y turismo de naturaleza"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030207",
+    "nombre": "Kishuara",
+    "provincia": "Andahuaylas",
+    "capital": "Kishuara",
+    "recursos": [
+      "Sitio arqueológico de Curamba",
+      "paisajes andinos y patrimonio cultural comunitario"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030608",
+    "nombre": "Ranracancha",
+    "provincia": "Chincheros",
+    "capital": "Ranracancha",
+    "recursos": [
+      "Paisajes andinos",
+      "comunidades agrícolas",
+      "arquitectura local y festividades patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030216",
+    "nombre": "Talavera",
+    "provincia": "Andahuaylas",
+    "capital": "Talavera",
+    "recursos": [
+      "Plaza",
+      "templo",
+      "patrimonio histórico local",
+      "mercados",
+      "gastronomía",
+      "agricultura y festividades"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030104",
+    "nombre": "Curahuasi",
+    "provincia": "Abancay",
+    "capital": "Curahuasi",
+    "recursos": [
+      "Complejo arqueológico de Saywite",
+      "miradores del Cañón del Apurímac",
+      "baños termales de Cconoc",
+      "paisajes del valle",
+      "producción de anís"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030602",
+    "nombre": "Anco-Huallo",
+    "provincia": "Chincheros",
+    "capital": "Uripa",
+    "recursos": [
+      "Plaza",
+      "templo",
+      "tradiciones chankas",
+      "agricultura",
+      "mercados y festividades patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030601",
+    "nombre": "Chincheros",
+    "provincia": "Chincheros",
+    "capital": "Chincheros",
+    "recursos": [
+      "Plaza",
+      "templo",
+      "arquitectura tradicional",
+      "mercados",
+      "gastronomía y celebraciones religiosas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030219",
+    "nombre": "Kaquiabamba",
+    "provincia": "Andahuaylas",
+    "capital": "Kaquiabamba",
+    "recursos": [
+      "Paisajes de montaña",
+      "agricultura",
+      "comunidades campesinas",
+      "fiestas patronales y caminos tradicionales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030202",
+    "nombre": "Andarapa",
+    "provincia": "Andahuaylas",
+    "capital": "Andarapa",
+    "recursos": [
+      "Paisajes rurales",
+      "comunidades agrícolas",
+      "caminos tradicionales",
+      "capillas y celebraciones patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030108",
+    "nombre": "San Pedro de Cachora",
+    "provincia": "Abancay",
+    "capital": "Cachora",
+    "recursos": [
+      "Pueblo tradicional",
+      "miradores del Cañón del Apurímac",
+      "acceso a la ruta de Choquequirao mediante Capuliyoc"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030208",
+    "nombre": "Pacobamba",
+    "provincia": "Andahuaylas",
+    "capital": "Pacobamba",
+    "recursos": [
+      "Bosque de Chinchay",
+      "paisajes naturales",
+      "biodiversidad",
+      "comunidades rurales y festividades locales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030105",
+    "nombre": "Huanipaca",
+    "provincia": "Abancay",
+    "capital": "Huanipaca",
+    "recursos": [
+      "Entorno del Cañón del Apurímac",
+      "miradores",
+      "paisajes montañosos",
+      "comunidades rurales y rutas de caminata. Verificar accesos y recursos específicos"
+    ],
+    "verificar": true
+  },
+  {
+    "id": "030605",
+    "nombre": "Ocobamba",
+    "provincia": "Chincheros",
+    "capital": "Ocobamba",
+    "recursos": [
+      "Paisajes agrícolas",
+      "comunidades campesinas",
+      "tradiciones locales",
+      "capillas y celebraciones religiosas"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030606",
+    "nombre": "Ongoy",
+    "provincia": "Chincheros",
+    "capital": "Ongoy",
+    "recursos": [
+      "Paisajes rurales",
+      "agricultura",
+      "caminos tradicionales",
+      "comunidades campesinas y fiestas patronales"
+    ],
+    "verificar": false
+  },
+  {
+    "id": "030604",
+    "nombre": "Huaccana",
+    "provincia": "Chincheros",
+    "capital": "Huaccana",
+    "recursos": [
+      "Paisajes del valle y del río Pampas",
+      "comunidades rurales",
+      "patrimonio local",
+      "ferias y fiestas patronales"
+    ],
+    "verificar": false
+  }
+]

@@ -1,0 +1,225 @@
+[
+  {
+    "id": 1,
+    "nombre": "Choquequirao",
+    "categoria": "arqueologia",
+    "provincia": "Abancay / Cusco (límite)",
+    "distritoId": "030108",
+    "descripcion": "Complejo inca sobre el cañón del Apurímac, conocido como la 'hermana sagrada de Machu Picchu'. Se llega por una caminata de varios días desde Cachora. Sus terrazas, plazas y la zona de las llamas de piedra lo hacen único.",
+    "lat": -13.3925,
+    "lng": -72.8453,
+    "imagen": "https://picsum.photos/seed/choquequirao/800/500",
+    "horario": "06:00 - 17:00",
+    "precio": 60,
+    "rating": 4.9,
+    "destacado": true,
+    "resenas": [
+      {
+        "id": 1,
+        "autor": "María P.",
+        "comentario": "Una caminata dura pero inolvidable.",
+        "puntaje": 5,
+        "fecha": "2026-10-01T12:00:00.000Z"
+      },
+      {
+        "id": 2,
+        "autor": "Jorge T.",
+        "comentario": "Casi sin turistas, muy tranquilo.",
+        "puntaje": 5,
+        "fecha": "2026-10-01T12:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Santuario Nacional del Ampay",
+    "categoria": "naturaleza",
+    "provincia": "Abancay",
+    "distritoId": "030109",
+    "descripcion": "Área natural protegida a pocos minutos de Abancay. Protege bosques de intimpa (Podocarpus) y lagunas como Angascocha y Uspaccocha, con el nevado Ampay como fondo.",
+    "lat": -13.5833,
+    "lng": -72.8833,
+    "imagen": "https://picsum.photos/seed/ampay/800/500",
+    "horario": "07:00 - 17:00",
+    "precio": 11,
+    "rating": 4.7,
+    "destacado": true,
+    "resenas": [
+      {
+        "id": 1,
+        "autor": "Lucía R.",
+        "comentario": "Ideal para una excursión de un día.",
+        "puntaje": 5,
+        "fecha": "2026-10-01T12:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Laguna de Pacucha",
+    "categoria": "naturaleza",
+    "provincia": "Andahuaylas",
+    "distritoId": "030209",
+    "descripcion": "Gran laguna cerca de Andahuaylas, con paseos en bote, aves y restaurantes que sirven pescado fresco. En sus alrededores hay restos arqueológicos de la cultura Chanka.",
+    "lat": -13.6039,
+    "lng": -73.3417,
+    "imagen": "https://picsum.photos/seed/pacucha/800/500",
+    "horario": "Abierto todo el día",
+    "precio": 0,
+    "rating": 4.6,
+    "destacado": true,
+    "resenas": [
+      {
+        "id": 1,
+        "autor": "Carlos M.",
+        "comentario": "Muy bonita al atardecer.",
+        "puntaje": 5,
+        "fecha": "2026-10-01T12:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Saywite",
+    "categoria": "arqueologia",
+    "provincia": "Curahuasi",
+    "distritoId": "030104",
+    "descripcion": "Sitio inca famoso por su gran monolito esculpido con más de 200 figuras de animales, canales y terrazas. Se encuentra cerca de Curahuasi, en la ruta Abancay - Cusco.",
+    "lat": -13.5753,
+    "lng": -72.7133,
+    "imagen": "https://picsum.photos/seed/saywite/800/500",
+    "horario": "08:00 - 17:00",
+    "precio": 10,
+    "rating": 4.4,
+    "destacado": false,
+    "resenas": [
+      {
+        "id": 1,
+        "autor": "Ana V.",
+        "comentario": "Perfecto para parar en el viaje a Cusco.",
+        "puntaje": 4,
+        "fecha": "2026-10-01T12:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Complejo Arqueológico de Sóndor",
+    "categoria": "arqueologia",
+    "provincia": "Andahuaylas",
+    "distritoId": "030205",
+    "descripcion": "Importante centro de la cultura Chanka con plataformas, plazas y construcciones ceremoniales sobre una colina que domina el valle.",
+    "lat": -13.65,
+    "lng": -73.38,
+    "imagen": "https://picsum.photos/seed/sondor/800/500",
+    "horario": "08:00 - 17:00",
+    "precio": 5,
+    "rating": 4.3,
+    "destacado": false,
+    "resenas": []
+  },
+  {
+    "id": 6,
+    "nombre": "Plaza de Armas de Abancay",
+    "categoria": "museos",
+    "provincia": "Abancay",
+    "distritoId": "030101",
+    "descripcion": "Corazón de la capital regional, rodeada de la catedral, edificios coloniales y cafés. Buen punto de partida para conocer la ciudad.",
+    "lat": -13.6339,
+    "lng": -72.8814,
+    "imagen": "https://picsum.photos/seed/abancay/800/500",
+    "horario": "Abierto todo el día",
+    "precio": 0,
+    "rating": 4.2,
+    "destacado": false,
+    "resenas": [
+      {
+        "id": 1,
+        "autor": "Pedro S.",
+        "comentario": "Ciudad tranquila y acogedora.",
+        "puntaje": 4,
+        "fecha": "2026-10-01T12:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "nombre": "Museo Arqueológico de Apurímac",
+    "categoria": "museos",
+    "provincia": "Abancay",
+    "distritoId": "030101",
+    "descripcion": "Exhibe piezas de las culturas Chanka, Wari e Inca halladas en la región, con cerámica, textiles y herramientas.",
+    "lat": -13.6348,
+    "lng": -72.879,
+    "imagen": "https://picsum.photos/seed/museo-apurimac/800/500",
+    "horario": "09:00 - 17:00",
+    "precio": 5,
+    "rating": 4.1,
+    "destacado": false,
+    "resenas": []
+  },
+  {
+    "id": 8,
+    "nombre": "Carnaval Abanquino",
+    "categoria": "festividades",
+    "provincia": "Abancay",
+    "distritoId": "030101",
+    "descripcion": "Una de las fiestas más vistosas de la región, con comparsas, danzas típicas, música y el tradicional baile de las 'Yunzas' durante febrero o marzo.",
+    "lat": -13.6325,
+    "lng": -72.882,
+    "imagen": "https://picsum.photos/seed/carnaval/800/500",
+    "horario": "Febrero - Marzo (según calendario)",
+    "precio": 0,
+    "rating": 4.8,
+    "destacado": true,
+    "resenas": [
+      {
+        "id": 1,
+        "autor": "Rosa H.",
+        "comentario": "Colorido y lleno de alegría.",
+        "puntaje": 5,
+        "fecha": "2026-10-01T12:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "nombre": "Mercado Central de Abancay",
+    "categoria": "gastronomia",
+    "provincia": "Abancay",
+    "distritoId": "030101",
+    "descripcion": "Lugar para probar el desayuno regional, jugos, panes, quesos y platos típicos como el cuy chactado y el chicharrón con mote.",
+    "lat": -13.6355,
+    "lng": -72.8825,
+    "imagen": "https://picsum.photos/seed/mercado/800/500",
+    "horario": "06:00 - 18:00",
+    "precio": 15,
+    "rating": 4.3,
+    "destacado": false,
+    "resenas": [
+      {
+        "id": 1,
+        "autor": "Diego L.",
+        "comentario": "Muy buen precio y sabor casero.",
+        "puntaje": 4,
+        "fecha": "2026-10-01T12:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "nombre": "Pescado de Pacucha (restaurantes de la laguna)",
+    "categoria": "gastronomia",
+    "provincia": "Andahuaylas",
+    "distritoId": "030209",
+    "descripcion": "A orillas de la laguna se sirven platos de pejerrey y trucha frescos, ideales después de un paseo en bote.",
+    "lat": -13.602,
+    "lng": -73.3395,
+    "imagen": "https://picsum.photos/seed/pejerrey/800/500",
+    "horario": "10:00 - 17:00",
+    "precio": 25,
+    "rating": 4.5,
+    "destacado": false,
+    "resenas": []
+  }
+]

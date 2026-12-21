@@ -1,0 +1,22 @@
+[
+  {
+    "id": "arqueologia",
+    "nombre": "Arqueología"
+  },
+  {
+    "id": "naturaleza",
+    "nombre": "Naturaleza"
+  },
+  {
+    "id": "gastronomia",
+    "nombre": "Gastronomía"
+  },
+  {
+    "id": "festividades",
+    "nombre": "Festividades"
+  },
+  {
+    "id": "museos",
+    "nombre": "Museos y ciudad"
+  }
+]

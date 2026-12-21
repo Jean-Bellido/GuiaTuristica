@@ -1,0 +1,6 @@
+node_modules
+dist
+.env
+*.local
+reporte-verificacion.txt
+.DS_Store
